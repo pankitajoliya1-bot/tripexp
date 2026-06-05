@@ -17,7 +17,7 @@ app.get('/', (req, res) => {
 });
 
 // Initialize SQLite Database
-const db = new sqlite3.Database('./data.db', (err) => {
+const db = new sqlite3.Database('/app/data.db', (err) => {
   if (err) {
     console.error('Database connection error:', err);
   } else {
